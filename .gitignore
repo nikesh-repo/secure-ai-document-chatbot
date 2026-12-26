@@ -1,0 +1,24 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB database
+chroma_db/
+
+# Private documents
+documents/
+
+# Secret credentials
+.env
+.env.*
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
